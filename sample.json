@@ -1,0 +1,35 @@
+{
+  "crate_capacity_kg": 10,
+  "items": [
+    {
+      "id": "E",
+      "mass_kg": 9,
+      "handling_group": "wet"
+    },
+    {
+      "id": "B",
+      "mass_kg": 6,
+      "handling_group": "dry"
+    },
+    {
+      "id": "C",
+      "mass_kg": 4,
+      "handling_group": "dry"
+    },
+    {
+      "id": "A",
+      "mass_kg": 6,
+      "handling_group": "dry"
+    },
+    {
+      "id": "F",
+      "mass_kg": 11,
+      "handling_group": "wet"
+    },
+    {
+      "id": "D",
+      "mass_kg": 2,
+      "handling_group": "dry"
+    }
+  ]
+}

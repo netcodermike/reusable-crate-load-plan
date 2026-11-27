@@ -1,0 +1,48 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "item_count": 6,
+    "crate_count": 3,
+    "crates": [
+      {
+        "crate": 1,
+        "handling_group": "dry",
+        "item_ids": [
+          "A",
+          "C"
+        ],
+        "loaded_kg": 10,
+        "free_kg": 0
+      },
+      {
+        "crate": 2,
+        "handling_group": "dry",
+        "item_ids": [
+          "B",
+          "D"
+        ],
+        "loaded_kg": 8,
+        "free_kg": 2
+      },
+      {
+        "crate": 3,
+        "handling_group": "wet",
+        "item_ids": [
+          "E"
+        ],
+        "loaded_kg": 9,
+        "free_kg": 1
+      }
+    ],
+    "overweight": [
+      {
+        "id": "F",
+        "handling_group": "wet",
+        "mass_kg": 11
+      }
+    ]
+  }
+}
